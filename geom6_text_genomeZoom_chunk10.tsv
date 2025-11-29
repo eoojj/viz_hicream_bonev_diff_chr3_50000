@@ -1,0 +1,5 @@
+group	label	showSelected1
+1	Cluster 42: 3580/16460 pixels shown, logFC -4.9 to 3.1, log10(p) 0.0 to 26.7	42
+1	Cluster 976: 708/907 pixels shown, logFC -1.5 to 4.4, log10(p) 0.0 to 5.9	976
+1	Cluster 1016: 272/6393 pixels shown, logFC -2.2 to 4.3, log10(p) 0.0 to 7.4	1016
+1	Cluster 1557: 439/2806 pixels shown, logFC -3.2 to 1.9, log10(p) 0.0 to 40.7	1557
